@@ -115,8 +115,7 @@ https://www.linkedin.com/in/samatha-kumbam-05539039b
 GitHub:
 https://github.com/samatha-93
 
-Portfolio:
-Coming soon
+
 
 ---
 
